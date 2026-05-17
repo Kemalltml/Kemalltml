@@ -1,16 +1,22 @@
-## Hi there 👋
+# Merhaba, Ben Kemal Temel 👋
 
-<!--
-**Kemalltml/Kemalltml** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aydın Adnan Menderes Üniversitesi Yönetim Bilişim Sistemleri (YBS) 1. sınıf öğrencisiyim. Kendimi her daim geliştirmeye ve de sektörde başarılı bir konumda bulunmaya odaklanmış durumdayım. 
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+###  Hakkımda
+-  **Eğitim:** Adnan Menderes Üniversitesi - Yönetim Bilişim Sistemleri
+-  **Konum:** Aydın/Bursa
+-  **Odak Alanlarım:** İş Analizi, Gereksinim Yönetimi, Veri Tabanları ve Web Teknolojileri (HTML5/CSS3)
+-  **Saha Deneyimi:** Otomotiv endüstrisinde (Beyçelik Gestamp) kalite kontrol ve operasyonel süreç disiplini tecrübesi
+
+---
+
+###  Geliştirdiğim Yetenekler & Eğitimler
+- **Sertifikalar:** BTK Akademi - Uluslararası İş Analizi Metodolojisi ve Teknikleri
+- **Sertifikalar:** BTK Akademi - HTML5 ile Web Geliştirme
+
+---
+
+### 📬 Benimle İletişime Geçin
+[<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/kemal-t-8331a2350)
