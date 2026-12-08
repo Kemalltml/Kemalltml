@@ -1,6 +1,6 @@
 # Merhaba, Ben Kemal Temel 👋
 
-Aydın Adnan Menderes Üniversitesi Yönetim Bilişim Sistemleri (YBS) 1. sınıf öğrencisiyim. Kendimi her daim geliştirmeye ve de sektörde başarılı bir konumda bulunmaya odaklanmış durumdayım. 
+Aydın Adnan Menderes Üniversitesi Yönetim Bilişim Sistemleri (YBS) 2. sınıf öğrencisiyim. Kendimi her daim geliştirmeye ve de sektörde başarılı bir konumda bulunmaya odaklanmış durumdayım. 
 
 ---
 
